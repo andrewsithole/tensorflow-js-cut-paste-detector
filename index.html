@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <style>
+        input {
+            width: 300px;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            margin: 10px 0;
+        }
+
+        input::after {
+            content: attr(data-confidence);
+            position: absolute;
+            right: 10px;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+<h1>Smart Form Validator Demo</h1>
+<p>Type naturally in one field, then try copy-pasting or typing super fast in another!</p>
+
+<form>
+    <div>
+        <label>Text 0:
+        <input type="text" id="name" placeholder="Type something here...">
+        </label><br>
+    </div>
+
+    <div>
+        <label>Text 1:
+        <input type="text" id="email" placeholder="Type something here...">
+        </label>
+    </div>
+</form>
+
+<script src="scripts.js"></script>
+</body>
+</html>
